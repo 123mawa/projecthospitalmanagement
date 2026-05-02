@@ -1,0 +1,21 @@
+# Node
+node_modules/
+
+# Composer
+/vendor/
+composer.lock
+
+# Environment
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Uploads and generated
+/uploads/
+*.log
